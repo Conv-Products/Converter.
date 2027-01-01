@@ -1,0 +1,8 @@
+.build-env/
+build/
+dist/
+*.dmg
+*.exe
+*.zip
+__pycache__/
+.DS_Store
